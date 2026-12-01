@@ -1,4 +1,4 @@
-# Myna Mahila Foundation — Data Analyst Intern Technical Assignment
+# Myna Mahila Foundation
 
 **Case Study:** Myna Bolo & Myna mHealth Digital Platform  
 **Analysis Window:** August 1, 2026 – January 20, 2027  
